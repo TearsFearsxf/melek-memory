@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "melek-memory"
+version = "1.0.0"
+authors = [
+    { name = "Melek Core Team", email = "info@melekcore.org" }
+]
+description = "Melek AI asistanı için 20x bilişsel hipokampüs ve bilgi grafiği katmanı"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Intended Audience :: Developers",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["melek_memory*"]
